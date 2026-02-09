@@ -1,0 +1,76 @@
+index.html
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aaron's Kitchen | Pure • Fresh • Homemade</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; font-family:'Poppins',sans-serif; background:#f7f3ed; color:#333; }
+    header { background:#3f5d2a; color:#fff; padding:25px 40px; display:flex; justify-content:space-between; align-items:center; }
+    header h1 { margin:0; font-size:2rem; }
+    nav a { color:#fff; margin-left:20px; text-decoration:none; font-weight:500; }
+    nav a:hover { text-decoration:underline; }
+    .hero { background:#e8efe2; padding:60px 20px; text-align:center; }
+    .hero h2 { font-size:2.5rem; color:#3f5d2a; }
+    .hero p { font-size:1.1rem; max-width:700px; margin:15px auto; }
+    .btn { display:inline-block; margin-top:20px; padding:12px 25px; background:#6b8e23; color:#fff; text-decoration:none; border-radius:6px; }
+    section { padding:60px 20px; max-width:1200px; margin:auto; }
+    .about { text-align:center; }
+    .products { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:25px; }
+    .card { background:#fff; padding:25px; border-radius:12px; box-shadow:0 6px 15px rgba(0,0,0,0.1); }
+    .card h3 { color:#3f5d2a; margin-top:0; }
+    .card ul { padding-left:20px; }
+    .why { background:#e8efe2; border-radius:15px; }
+    .why ul { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:15px; list-style:none; padding:0; }
+    .why li { background:#fff; padding:15px; border-radius:8px; text-align:center; font-weight:500; }
+    .contact { text-align:center; }
+    footer { background:#3f5d2a; color:#fff; text-align:center; padding:25px; }
+  </style>
+</head>
+<body><header>
+  <h1>Aaron's Kitchen</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#why">Why Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header><section class="hero" id="home" style="background:url('poster.jpg') center/cover no-repeat;">
+  <div style="background:rgba(255,255,255,0.85); padding:40px; border-radius:15px; max-width:800px; margin:auto;">
+    <h2>Healthy Homemade Goodness</h2>
+    <p>Pure, fresh and hygienically prepared food products made with love — just like home.</p>
+    <a href="https://wa.me/916304027725?text=Hi%20Aaron%E2%80%99s%20Kitchen%2C%20I%20would%20like%20to%20order%20this%20product.?text=Hi%20Aaron%E2%80%99s%20Kitchen%2C%20I%20would%20like%20to%20place%20an%20order." class="btn">Order on WhatsApp</a>
+  </div>
+</section><section class="about" id="about">
+  <h2>About Aaron's Kitchen</h2>
+  <p>At <strong>Aaron's Kitchen</strong>, we believe food should be healthy, natural and full of care. Every product is freshly prepared using high-quality ingredients, without preservatives, ensuring taste and nutrition for your family.</p>
+</section><section id="products">
+  <h2 style="text-align:center;">Our Products</h2>
+  <div class="products">
+    <div class="card"><h3>Dosa Batter</h3><ul><li>Nutritious & healthy</li><li>Soft dosas & idlis</li><li>Rich in calcium & fiber</li></ul><a href="https://wa.me/916304027725?text=Hi%20Aaron%E2%80%99s%20Kitchen%2C%20I%20would%20like%20to%20order%20this%20product." class="btn">Order on WhatsApp</a></div>
+    <div class="card"><h3>Ragi Batter</h3><ul><li>Freshly ground</li><li>No preservatives</li><li>Crispy dosas</li></ul><a href="https://wa.me/916304027725?text=Hi%20Aaron%E2%80%99s%20Kitchen%2C%20I%20would%20like%20to%20order%20this%20product." class="btn">Order on WhatsApp</a></div>
+    <div class="card"><h3>ABC Powder</h3><ul><li>Power-packed health mix</li><li>Ideal for kids & adults</li></ul><a href="https://wa.me/916304027725?text=Hi%20Aaron%E2%80%99s%20Kitchen%2C%20I%20would%20like%20to%20order%20this%20product." class="btn">Order on WhatsApp</a></div>
+    <div class="card"><h3>Multigrain Dosa Mix</h3><ul><li>Nourishing blend</li><li>Soft & crispy dosas</li><li>No preservatives</li></ul><a href="https://wa.me/916304027725?text=Hi%20Aaron%E2%80%99s%20Kitchen%2C%20I%20would%20like%20to%20order%20this%20product." class="btn">Order on WhatsApp</a></div>
+    <div class="card"><h3>Hot Chocolate Mix</h3><ul><li>Rich & creamy taste</li><li>Natural ingredients</li></ul><a href="https://wa.me/916304027725?text=Hi%20Aaron%E2%80%99s%20Kitchen%2C%20I%20would%20like%20to%20order%20this%20product." class="btn">Order on WhatsApp</a></div>
+    <div class="card"><h3>Curry Chilli Powder</h3><ul><li>Aromatic spice blend</li><li>Perfect for curries</li></ul><a href="https://wa.me/916304027725?text=Hi%20Aaron%E2%80%99s%20Kitchen%2C%20I%20would%20like%20to%20order%20this%20product." class="btn">Order on WhatsApp</a></div>
+  </div>
+</section><section class="why" id="why">
+  <h2 style="text-align:center;">Why Choose Us?</h2>
+  <ul>
+    <li>100% Homemade</li>
+    <li>Freshly Prepared</li>
+    <li>No Preservatives</li>
+    <li>Bulk & Regular Orders</li>
+    <li>Limited Fresh Stock</li>
+  </ul>
+</section><section class="contact" id="contact">
+  <h2>Contact & Orders</h2>
+  <p>📞 Phone / WhatsApp: <strong>+91 XXXXXXXXXX</strong></p>
+  <p>📍 Location: <strong>Your City, India</strong></p>
+  <a class="btn" href="https://wa.me/916304027725?text=Hi%20Aaron%E2%80%99s%20Kitchen%2C%20I%20would%20like%20to%20order%20this%20product.">Order on WhatsApp</a>
+</section><footer>
+  <p>© 2026 Aaron's Kitchen | Pure • Fresh • Homemade</p>
+</footer></body>
+</html>
